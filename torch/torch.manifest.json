@@ -1,0 +1,306 @@
+{
+  "source": "torch/v17",
+  "overlay_zmatch": null,
+  "overlay_diffs": [],
+  "production_strip": {
+    "files_modified": 6,
+    "calls_stripped": 106
+  },
+  "boot_mode": "prerun",
+  "post_sleep_s": 0,
+  "target_arch": 89,
+  "keep_nvrtc": false,
+  "prebaked_ptx": [
+    {
+      "module": "zmatch/t0_native/conv3x3_nhwc_cuda.py",
+      "cache_key": "conv3x3_nhwc",
+      "filename": "conv3x3_nhwc_sm89_ef9f200504a0df30.ptx",
+      "bytes": 171161,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/d384_cuda.py",
+      "cache_key": "d384",
+      "filename": "d384_sm89_58794ef242bef5d4.ptx",
+      "bytes": 155139,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/eloftr_cuda.py",
+      "cache_key": "eloftr_nhwc_v1",
+      "filename": "eloftr_nhwc_v1_sm89_df4b83a96422218b.ptx",
+      "bytes": 88732,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/gjpeg_rgb_cuda.py",
+      "cache_key": "gjpeg_batch_420_v5",
+      "filename": "gjpeg_batch_420_v5_sm89_bacda536ff3036ec.ptx",
+      "bytes": 603939,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/lg_sp_cuda.py",
+      "cache_key": "lg_sp_v1",
+      "filename": "lg_sp_v1_sm89_08c8ab5e7306d1aa.ptx",
+      "bytes": 123549,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/tier0b_gpu.py",
+      "cache_key": "tier0b_verify_v6",
+      "filename": "tier0b_verify_v6_sm89_5bec485787eefbac.ptx",
+      "bytes": 993042,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    },
+    {
+      "module": "zmatch/t0_native/zncc_cuda.py",
+      "cache_key": "zncc_fused_2d_v2",
+      "filename": "zncc_fused_2d_v2_sm89_a165f7e00eba97a4.ptx",
+      "bytes": 62673,
+      "ptx_version": "8.4",
+      "ptx_target": "sm_89",
+      "source": "ptx-cache-dir:.audit/runtime/native"
+    }
+  ],
+  "prebaked_cubins": {
+    "conv3x3_nhwc_sm89_ef9f200504a0df30.cubin": {
+      "bytes": 55712,
+      "sha256": "7d28347bb481f63da8247d584b527eebc06f65ea9859e0602d807a4122e16131",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "455619693977c2c583d2b12ac00a3614ff9b7a3db7fc8b23b894c1bcac3564cb"
+    },
+    "d384_sm89_58794ef242bef5d4.cubin": {
+      "bytes": 79648,
+      "sha256": "766df9418c08021c08204a0566a4d0ea6abbd4e303c1ca09ab509d2fcc446532",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "38ed63e873dd668e4fa60b999d0a87959798095c13a50bc747c7bf18515d08b4"
+    },
+    "eloftr_nhwc_v1_sm89_df4b83a96422218b.cubin": {
+      "bytes": 56224,
+      "sha256": "4d1ccd0b16a267cff9d9e0fa8a3fa32bb9b836ae7f7ab2d3da119b839163a646",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "5dae6a0393ecef0685f07da8f68e47e188322843786a851d219825b9b0dd33d4"
+    },
+    "gjpeg_batch_420_v5_sm89_bacda536ff3036ec.cubin": {
+      "bytes": 271888,
+      "sha256": "be2565383a8d51be513d5c384ce2760efa67658f301a7d2ee74a85ff3a35754a",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "d4c3e23385f624b87bf58ff22399a352bcac0d60c64482e1b6dc17d54bc90312"
+    },
+    "lg_sp_v1_sm89_08c8ab5e7306d1aa.cubin": {
+      "bytes": 75872,
+      "sha256": "b39b18c58aa9a7fc3b2f54869c1e7fe6e3dd1c64bb64245650b6ccdeda3587fc",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "c01bc57487c43a7ad8011c6b369b7f2bb7b00a14daea48a675f9863de88a25db"
+    },
+    "tier0b_verify_v6_sm89_5bec485787eefbac.cubin": {
+      "bytes": 537144,
+      "sha256": "cd9d20fb1890dcef6bbc1bc7ec6751ed9dd8a89d5dea0e8aa5cffee00ee22a37",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "074e86062af28c04ad949f7794362bab7ab364dafcfcf370bf39ca642b8db871"
+    },
+    "zncc_fused_2d_v2_sm89_a165f7e00eba97a4.cubin": {
+      "bytes": 67424,
+      "sha256": "e39074cf3c3e1514f94b19b12a24a16b4ff91edaea96770386ff6a25ebc84cc8",
+      "ptxas": "12.4.99",
+      "compiler": "12.4.127",
+      "ptx_sha256": "cb7f5ed217b98e09428edde3a479288248844e722633c0dd566b51702c10f39c"
+    }
+  },
+  "dropped_unsafe_ptx": [],
+  "cudnn_mode": "off",
+  "drop_unused_wheels": true,
+  "lint": {
+    "files_checked": 41,
+    "warnings": []
+  },
+  "artifacts": [
+    {
+      "status": "PASS",
+      "archive": "torch.tar",
+      "archive_bytes": 926965760,
+      "archive_sha256": "458bd99cd49e7c2222c37b391a7ed24956218a06083bc9fcf0d5cb655c167ebb",
+      "image_id": "41790a1e3bc6073f662b343665780a0c334c05f4d7be4e6f9546720609dcc5b3",
+      "repo_tags": [
+        "lattice-pair:torch"
+      ],
+      "arch": "amd64",
+      "os": "linux",
+      "env": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LANG=C.UTF-8",
+        "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "PYTHON_VERSION=3.11.18",
+        "PYTHON_SHA256=9120e0a653868f6e3698d36cdd99e5a58903ec9469e448f21d98f7b16d8fa290",
+        "NVIDIA_VISIBLE_DEVICES=all",
+        "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "OPENBLAS_NUM_THREADS=1",
+        "OMP_NUM_THREADS=1",
+        "MKL_NUM_THREADS=1",
+        "NUMEXPR_NUM_THREADS=1",
+        "PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True",
+        "ZM_PROFILE=v60_sub30",
+        "ZM_CUDNN=0",
+        "ZM_FAST_EXIT=1",
+        "ZM_FAST_EXIT_ACTIVE=1",
+        "ZM_LOG_CUDA_PEAK=0",
+        "ZM_DEFER_TAIL=1",
+        "ZM_EL_SPARSE_FPN=1",
+        "ZM_LG_ROT_SCREEN=0",
+        "ZM_LG_RESCUE_BIAS=0",
+        "ZM_ROMA_CASCADE_K=0",
+        "ZM_TPL13_GPU_FFT=0",
+        "ZM_FORK_CACHE_MB=192",
+        "ZM_IMG_CACHE_MB=24576",
+        "ZM_BS=512",
+        "ZM_SIFTP=8",
+        "ZM_TOTAL_BUDGET=3420",
+        "ZM_BUDGET=2100",
+        "ZM_IN=/input_path",
+        "ZM_OUT=/output_path",
+        "ZM_MODELS=/workspace/models",
+        "ZM_BOOT_MODE=prerun",
+        "ZM_POST_SLEEP_S=0",
+        "ZM_SP_CONV1A_FAST=1",
+        "ZM_SP_WMMA=1",
+        "ZM_SP_FUSED_NMS=1",
+        "ZM_LG_FUSED_CUDA=1",
+        "ZM_EL_DUAL_MNN_CUDA=1",
+        "ZM_DINO_FUSED_ADDLN=0",
+        "ZM_EL_FINE_WMMA=1",
+        "ZM_EL_COARSE_NHWC=1",
+        "ZM_EL_BB_WMMA=1",
+        "ZM_DINO_CUDAGRAPH=1",
+        "ZM_SP_CUDAGRAPH=1",
+        "ZM_EL_CUDAGRAPH=1",
+        "ZM_LG_CUDAGRAPH=1",
+        "ZM_T0_P2_SKIP_GAP=0"
+      ],
+      "layers": [
+        {
+          "idx": 0,
+          "blob": "blobs/sha256/60e891f114eabfb0d007b28cfb2faa74f6ab8edd1a69c8df61338eb992956011",
+          "is_gz": true,
+          "blob_bytes": 33564587,
+          "raw_bytes": 86937600,
+          "diff_id": "sha256:2017f720a5b05cc9837b86d110b74a787257830e70303a968399b49f2ca128c5",
+          "files": 1932
+        },
+        {
+          "idx": 1,
+          "blob": "blobs/sha256/dd698673abd32deb7d1c28febdda87d46ea8ca50984b048e6290d3e8e8a1c43b",
+          "is_gz": true,
+          "blob_bytes": 421929549,
+          "raw_bytes": 1041950720,
+          "diff_id": "sha256:a47e14c43a61b72c5ac05340863d15acb466ed16d98a1ad19baf98747f538047",
+          "files": 4663
+        },
+        {
+          "idx": 2,
+          "blob": "blobs/sha256/13409c9b9074491b6a47d93b67a3a0baf74e69ab8a2d847a15281ee8e0b36662",
+          "is_gz": false,
+          "blob_bytes": 471459840,
+          "raw_bytes": 471459840,
+          "diff_id": "sha256:13409c9b9074491b6a47d93b67a3a0baf74e69ab8a2d847a15281ee8e0b36662",
+          "files": 89
+        }
+      ],
+      "weights_sha256": {
+        "dinov2_active2_fp16.pth": "e4dce2f6694730b69bdc57e18eb26a4bbd914b389e0e4778f495103bd5db67a1",
+        "dinov2_active_fp16.pth": "9cc9e94a7320ffdfc3f462abdcd9590be4f645544e97421a83ff10e5ce316276",
+        "eloftr_outdoor_deploy_fp16.pth": "664e013ac3a48d6b42ce3bd76e131c7d3f69270bc0d79465a12da314eb5a43a7",
+        "superpoint_lightglue_fp16.pth": "217824d953956a25f13098691f43dc71c9f81a7d94031ccc3ca820dcfd33866c",
+        "superpoint_v1_fp16.pth": "30b50911849580b97f61ffe82712d60ad00c0c25c01b57be0375ffb20df1554a"
+      },
+      "stubs_bytes": {
+        "nvidia/cuda_cupti/lib/libcupti.so.12": 14304,
+        "nvidia/cuda_nvrtc/lib/libnvrtc.so.12": 14304,
+        "nvidia/cufft/lib/libcufft.so.11": 14304,
+        "nvidia/curand/lib/libcurand.so.10": 13920,
+        "nvidia/cusparse/lib/libcusparse.so.12": 30688,
+        "cusparselt/lib/libcusparseLt.so.0": 14224,
+        "nvidia/nccl/lib/libnccl.so.2": 14224,
+        "nvidia/nvjitlink/lib/libnvJitLink.so.12": 13920
+      },
+      "nvrtc_bytes": {},
+      "cudnn_mode": "off",
+      "cudnn_bytes": {
+        "libcudnn.so.9": 104664
+      },
+      "ptx_files": {
+        "conv3x3_nhwc_sm89_ef9f200504a0df30.ptx": {
+          "sha256": "455619693977c2c583d2b12ac00a3614ff9b7a3db7fc8b23b894c1bcac3564cb",
+          "bytes": 171161,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "d384_sm89_58794ef242bef5d4.ptx": {
+          "sha256": "38ed63e873dd668e4fa60b999d0a87959798095c13a50bc747c7bf18515d08b4",
+          "bytes": 155139,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "eloftr_nhwc_v1_sm89_df4b83a96422218b.ptx": {
+          "sha256": "5dae6a0393ecef0685f07da8f68e47e188322843786a851d219825b9b0dd33d4",
+          "bytes": 88732,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "gjpeg_batch_420_v5_sm89_bacda536ff3036ec.ptx": {
+          "sha256": "d4c3e23385f624b87bf58ff22399a352bcac0d60c64482e1b6dc17d54bc90312",
+          "bytes": 603939,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "lg_sp_v1_sm89_08c8ab5e7306d1aa.ptx": {
+          "sha256": "c01bc57487c43a7ad8011c6b369b7f2bb7b00a14daea48a675f9863de88a25db",
+          "bytes": 123549,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "tier0b_verify_v6_sm89_5bec485787eefbac.ptx": {
+          "sha256": "074e86062af28c04ad949f7794362bab7ab364dafcfcf370bf39ca642b8db871",
+          "bytes": 993042,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        },
+        "zncc_fused_2d_v2_sm89_a165f7e00eba97a4.ptx": {
+          "sha256": "cb7f5ed217b98e09428edde3a479288248844e722633c0dd566b51702c10f39c",
+          "bytes": 62673,
+          "ptx_version": "8.4",
+          "ptx_target": "sm_89"
+        }
+      },
+      "cubin_files": {
+        "conv3x3_nhwc_sm89_ef9f200504a0df30.cubin": "7d28347bb481f63da8247d584b527eebc06f65ea9859e0602d807a4122e16131",
+        "d384_sm89_58794ef242bef5d4.cubin": "766df9418c08021c08204a0566a4d0ea6abbd4e303c1ca09ab509d2fcc446532",
+        "eloftr_nhwc_v1_sm89_df4b83a96422218b.cubin": "4d1ccd0b16a267cff9d9e0fa8a3fa32bb9b836ae7f7ab2d3da119b839163a646",
+        "gjpeg_batch_420_v5_sm89_bacda536ff3036ec.cubin": "be2565383a8d51be513d5c384ce2760efa67658f301a7d2ee74a85ff3a35754a",
+        "lg_sp_v1_sm89_08c8ab5e7306d1aa.cubin": "b39b18c58aa9a7fc3b2f54869c1e7fe6e3dd1c64bb64245650b6ccdeda3587fc",
+        "tier0b_verify_v6_sm89_5bec485787eefbac.cubin": "cd9d20fb1890dcef6bbc1bc7ec6751ed9dd8a89d5dea0e8aa5cffee00ee22a37",
+        "zncc_fused_2d_v2_sm89_a165f7e00eba97a4.cubin": "e39074cf3c3e1514f94b19b12a24a16b4ff91edaea96770386ff6a25ebc84cc8"
+      },
+      "post_sleep_s": "0"
+    }
+  ]
+}

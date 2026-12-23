@@ -1,0 +1,20 @@
+{
+  "docker_load_s": 39.15,
+  "probe_out": "IMPORT_MS cv2_np=241.2 torch=1684.5 zmatch=17.6 total=1943.3\nCUBINS_OK 7/7 cold_ms=310.7 nvrtc=None",
+  "linux_l1_gunzip": "a47e14c43a61b72c5ac05340863d15acb466ed16d98a1ad19baf98747f538047  -\nLINUX_L1_GUNZIP_SHA_S=5.45",
+  "prerun_2p5s": "total 8\ndrwxr-xr-x 2 root root 100 Dec 14 14:48 .\ndrwxrwxrwt 3 root root  60 Dec 14 14:48 ..\n-rw-r--r-- 1 root root  12 Dec 14 14:48 inp\n-rw-r--r-- 1 root root   0 Dec 14 14:48 log\n-rw-r--r-- 1 root root   5 Dec 14 14:48 pid",
+  "exec_s": 50,
+  "total_from_start_s": 53.14,
+  "stop_s": 0.145,
+  "exit_code": 0,
+  "shm_clean": true,
+  "cal_v2_docker": {
+    "R1": 1,
+    "R5": 1,
+    "Acc05": 1,
+    "Acc75": 1,
+    "mIoU": 0.983346,
+    "t1_diff_vs_v65": 0,
+    "max_box_px_vs_v65": 0.4653
+  }
+}

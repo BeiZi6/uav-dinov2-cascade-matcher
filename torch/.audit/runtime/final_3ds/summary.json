@@ -1,0 +1,126 @@
+{
+  "cal_v2": {
+    "wall_s": 41.13,
+    "med_w": 83.5,
+    "med_mhz": 2685.0,
+    "R1": 1.0,
+    "R5": 1.0,
+    "Acc05": 1.0,
+    "Acc75": 1.0,
+    "mIoU": 0.983144,
+    "t1_diff": 0,
+    "t5_diff": 4,
+    "max_box_px": 0.7319,
+    "max_box_q": 74,
+    "t1_flips": [],
+    "stages": {
+      "tier0_cascade": 2.8,
+      "tier0c_dual_lock": 1.5,
+      "stage1_scan": 3.2,
+      "tier1_lgfast": 3.6,
+      "stage2a_semantic": 7.8,
+      "stage2b_geo": 7.1,
+      "stage2b_rescues_and_sift": 4.0,
+      "pass2_zoom": 1.0,
+      "roma_cascade": 0.0,
+      "stage2c_warp": 1.6,
+      "stage2c_tpl13": 1.7,
+      "stage2c_anom_roma": 2.2,
+      "tier1_targeted": 0.0,
+      "stage2b_tail_deferred": 0.0,
+      "tier2_fallback": 0.0,
+      "write_out": 0.0
+    }
+  },
+  "mirror": {
+    "wall_s": 22.0,
+    "med_w": 56.6,
+    "med_mhz": 2685.0,
+    "R1": 1.0,
+    "R5": 1.0,
+    "Acc05": 1.0,
+    "Acc75": 1.0,
+    "mIoU": 0.999552,
+    "t1_diff": 0,
+    "t5_diff": 1,
+    "max_box_px": 0.3126,
+    "max_box_q": 78,
+    "t1_flips": [],
+    "stages": {
+      "tier0_cascade": 3.3,
+      "tier0c_dual_lock": 0.9,
+      "stage1_scan": 0.0,
+      "tier1_lgfast": 0.8,
+      "stage2a_semantic": 2.8,
+      "stage2b_geo": 3.6,
+      "stage2b_rescues_and_sift": 1.5,
+      "pass2_zoom": 0.8,
+      "roma_cascade": 0.0,
+      "stage2c_warp": 1.7,
+      "stage2c_tpl13": 0.8,
+      "stage2c_anom_roma": 2.9,
+      "tier1_targeted": 0.0,
+      "write_out": 0.0
+    }
+  },
+  "1048x836": {
+    "wall_s": 173.49,
+    "med_w": 71.9,
+    "med_mhz": 2685.0,
+    "R1": 0.9784688995215312,
+    "R5": 0.9988038277511961,
+    "Acc05": 0.16985645933014354,
+    "Acc75": 0.16985645933014354,
+    "mIoU": 0.256659,
+    "t1_diff": 15,
+    "t5_diff": 6,
+    "max_box_px": 0.9329,
+    "max_box_q": 171,
+    "t1_flips": [
+      [
+        8,
+        43,
+        386
+      ],
+      [
+        13,
+        412,
+        48
+      ],
+      [
+        15,
+        51,
+        426
+      ],
+      [
+        21,
+        444,
+        58
+      ],
+      [
+        41,
+        386,
+        43
+      ]
+    ],
+    "stages": {
+      "tier0_cascade": 41.8,
+      "tier0c_dual_lock": 6.3,
+      "stage1_scan": 21.0,
+      "tier1_lgfast": 5.4,
+      "stage2a_semantic": 17.4,
+      "stage2b_geo": 18.5,
+      "stage2b_rescues_and_sift": 9.8,
+      "pass2_zoom": 11.7,
+      "roma_cascade": 0.0,
+      "stage2c_warp": 20.1,
+      "stage2c_tpl13": 5.1,
+      "stage2c_anom_roma": 9.8,
+      "tier1_targeted": 0.0,
+      "stage15_fast_lock": 1.2,
+      "stage2b_tail_deferred": 1.3,
+      "tier2_fallback": 0.0,
+      "write_out": 0.0
+    }
+  }
+}
